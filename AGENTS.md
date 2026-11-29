@@ -144,6 +144,7 @@ lines. Report a commit hash only after the separately authorized commit phase.
 
 ## Learning Loop
 
-Before the final handoff of a task in which the user corrected how you work, a rule was missing or
-wrong, or you found a durable non-obvious fact, read `LEARNING.md` and propose rule edits. Also do
-it when the user asks for a retro. Most tasks add nothing; keep the rules lean.
+At the end of every session, and before the final handoff of a task in which the user corrected
+how you work (including corrections given after a handoff), a rule was missing or wrong, or you
+found a durable non-obvious fact, read `LEARNING.md` and propose rule edits, or say there are none.
+Also do it when the user asks for a retro. Keep the rules lean.
