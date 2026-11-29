@@ -36,7 +36,8 @@ replies, commit reports, and status answers.
   skipped in one line. No praise, apology, or self-assessment.
 - Teach while working: for each change, say in a sentence or two what it does and why.
 - Persian: when the user asks for Persian or writes in Finglish, answer in Persian script, inline
-  in the chat, wrapped in `<div dir="rtl">` (with blank lines around it) so it aligns right in the UI.
+  in the chat as plain Markdown, never wrapped in HTML: start every paragraph, list item and table
+  cell with a Persian word (or U+200F when it must open with code) so it renders right to left.
   Say tech terms as Persian developers do: Persian (class, memory), English if Persian is forced
   (load), no word-for-word idioms; code in backticks. No Persian in files unless asked. No Finglish.
 
