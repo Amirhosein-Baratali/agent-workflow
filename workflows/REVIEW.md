@@ -88,8 +88,9 @@ In step 2, list findings by severity, then one line per quality question (safety
 other parts affected, tests before release, simplicity, comments and names), open questions, and
 a verification note. With no actionable findings, say so and name coverage gaps; never invent one.
 
-Draft MR/PR comments in English, one at a time for approval: one or two short sentences of why
-and a one-line ask; severity and evidence stay in chat. Name the diff line to post on; add a
+Draft MR/PR comments in English, one at a time for approval, short and plain: at most two short
+sentences (what breaks, then the ask), everyday words, no history or background the author does
+not need; severity, evidence, and detail stay in chat. Replies to threads follow the same limit. Name the diff line to post on; add a
 `suggestion:-X+Y` block for small fixes (it only reaches lines next to that one). Copy the final
 text with `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 pbcopy` (rendered chat breaks the Markdown).
 
