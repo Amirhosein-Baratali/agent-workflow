@@ -11,7 +11,7 @@ merge unless the user separately authorizes that action.
    each finding once; after three rounds on one MR, suggest rethinking the approach.
 2. Read the MR/PR description and linked issue (else the task ID in the branch); on a re-review,
    also every thread and open ask, the pipeline, and commit messages against the project's MR
-   rules. If you cannot read them (no GitLab access), ask the user to paste them or say so.
+   rules, and check that the description, docs, and test claims still match the latest code. If you cannot read them (no GitLab access), ask the user to paste them or say so.
 3. Extract acceptance criteria and non-goals. If the contract is unavailable, report the scope gap
    and do not infer product requirements.
 4. Inspect the diff summary and changed files before opening whole files.
@@ -41,6 +41,23 @@ Trace affected contracts, call sites, and tests beyond the diff. Follow each cha
 the UI that renders it, shared components included, and through every re-entry (init, start or
 resume reloads, results arriving mid-load); trace the first frame instead of dismissing a visible
 symptom by lifecycle reasoning. Do not scan unrelated modules or run a full build by default.
+
+Check every change against the `AGENTS.md` code rules: compare each new file with its closest
+siblings in the same module, and check moved or copied code against its new context.
+
+Check complexity and reuse against `AGENTS.md` Core Standards, including custom serializers and
+helper abstractions; check reusable component defaults against `IMPLEMENTATION.md`.
+
+For UI changes, apply the project profile's component/default/spacing rules. Check existing shared
+components and utility owners before accepting duplicates or invariant parameters; trace loading
+across the whole screen, expandable-content clearance, and realistic preview states. Verify the
+response actually provides the status a color/icon claims; an unrelated capability flag is not
+equivalent. Keep future-ticket placeholders and unrequested edge-case behavior out of the change.
+
+For new or renamed inputs, apply the profile's naming and lint-coverage checks; an enabled rule
+does not necessarily cover every declaration kind. For changed row/model variants, trace test
+subtype filters and preserved assertions. Use `TESTING.md` for revision/scope and report-status
+evidence; missing static or visual verification remains an explicit gap.
 
 ## Finding Quality Bar
 

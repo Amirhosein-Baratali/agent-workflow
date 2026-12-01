@@ -14,9 +14,30 @@ needed.
   obviously good ones. A change outside the task is allowed only when the in-scope fix cannot work
   without it (for example, to compile); name it and say why in the plan first. Report anything
   else as a follow-up; never do it.
-- Prefer the smallest, safest change that meets the acceptance criteria: fewest files, existing
-  code reused, few focused tests. A larger or more general one needs a stated reason.
+- Prefer the smallest, safest, simplest change that meets the acceptance criteria and follows
+  existing project structure and patterns: apply DRY by reusing existing components and logic
+  (a value or rule used in more than one place, such as a name, default, parsing, or validation,
+  has one owner every use calls, so copies cannot drift), touch few files, and use focused tests. Extract shared code when it removes meaningful duplication
+  without adding unnecessary abstraction.
+  Add custom machinery only when existing code cannot meet a concrete requirement.
+- Prefer one mechanism that makes a wrong state impossible over checks that catch it later;
+  remove a check nothing can make fail. When two things must agree, check both directions and
+  every entry point, including ones that run everything at once.
+- Code rules (implementation follows them, review checks every change against them):
+  - New code matches the closest existing code of the same kind in the same module on every
+    axis: DI and factory helpers, state and function layout, preview data, formatting, naming.
+    Open those sibling files before writing; any difference must be deliberate and stated.
+  - Share code only at a level the project already shares it. Similar screens do not justify a
+    new screen- or flow-level wrapper the project has nowhere else; share the smallest piece (an
+    item, a helper), and never pull another task's code into a new abstraction.
+  - Moved or copied code is new code: check every type, destination, constant, and id it names
+    against the new context (where navigation returns, which feature or type it records). That
+    it already exists elsewhere does not prove it fits.
+  - Tests assert literal expected values, never values read from the code under test or an
+    object it built (`TESTING.md` Quality Rules).
 - Never expose secrets, credentials, private configuration, or sensitive user data.
+- Launch, install, or run apps on an emulator/simulator only when the user explicitly requests
+  that run. General approval to implement or verify a task does not authorize emulator runs.
 - When the user asks to change "the rules", "your skills", or "the workflow", edit
   `~/agent-workflow/`, not tool-private memory. `LEARNING.md` says which file.
 

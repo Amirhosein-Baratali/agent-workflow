@@ -9,7 +9,8 @@ work.
 2. Inspect `git status --short` and the final targeted files.
 3. Identify pre-existing changes that overlap the task. Work around them; stop if safe separation
    is impossible.
-4. Confirm project patterns, explicit non-goals, and the narrow verification command.
+4. Confirm project patterns, explicit non-goals, and the narrow verification command; open the
+   closest sibling files the `AGENTS.md` code rules require.
 5. When creating a new task branch (feature or fix), never let it track its base branch. Cut it
    with `git switch --no-track -c <branch> origin/<base>`, then point its upstream at a remote
    branch of its own name: `git config branch.<branch>.remote origin` and
@@ -27,7 +28,8 @@ work.
   error messages from those constants.
 - Reuse before introducing a new abstraction or dependency. Extend the existing event, state, UI
   control, or test instead of adding a parallel one (for example, never a second button for one
-  action).
+  action). New reusable components own their normal defaults; callers pass required data and
+  override only what their use case changes.
 - Avoid signature or constructor changes that ripple into many call sites and tests when a local
   change works.
 - Avoid unrelated cleanup, speculative generalization, and silent scope growth.
@@ -64,6 +66,8 @@ For large work, stop after the first slice as `LARGE_CHANGE.md` requires.
 Before handoff:
 
 - compare the final diff against every acceptance criterion;
+- review your own diff as a reviewer would, against the `AGENTS.md` code rules and the sibling
+  files, and fix every mismatch before handoff;
 - answer the six quality questions in the handoff, one line each with evidence: is it the safest
   way; is it efficient on hot paths; what else can break (callers, stored data, other platforms,
   older app versions); which tests release still needs; is it the simplest diff a reviewer or the
