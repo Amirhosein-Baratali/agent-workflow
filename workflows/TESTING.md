@@ -77,3 +77,6 @@ test scope actually ran and passed.
 Read counts from the test reports and distinguish executed, cached, and `UP-TO-DATE` tasks when
 reporting results. An existing `xtest`/skip remains a coverage gap, not a pass. Keep compilation,
 tests, static analysis, and visual checks distinct; claim only the checks actually performed.
+A green task covers only the sources it reads: before calling a compile or static-analysis run
+clean, confirm its source sets include every changed file, test sources included, and run the
+missing task or name the gap.
