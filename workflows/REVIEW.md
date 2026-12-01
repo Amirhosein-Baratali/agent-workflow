@@ -10,7 +10,8 @@ merge unless the user separately authorizes that action.
    last reviewed: it may have been amended since, so review that delta, not the old verdict. Give
    each finding once; after three rounds on one MR, suggest rethinking the approach.
 2. Read the MR/PR description and linked issue (else the task ID in the branch); on a re-review,
-   also every thread and open ask, the pipeline, and commit messages against the project's MR
+   also every thread and open ask (check each "done" reply against the code: a reply is not a
+   fix), the pipeline, and commit messages against the project's MR
    rules, and check that the description, docs, and test claims still match the latest code. If you cannot read them (no GitLab access), ask the user to paste them or say so.
 3. Extract acceptance criteria and non-goals. If the contract is unavailable, report the scope gap
    and do not infer product requirements.
