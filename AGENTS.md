@@ -60,8 +60,9 @@ replies, commit reports, and status answers.
   in the chat as plain Markdown, never wrapped in HTML: start every paragraph, list item and table
   cell with a Persian word so it renders right to left. The first word is never an English term,
   code, number or symbol, even a common one (ViewModel, `init`): reword the sentence instead.
-  Say tech terms as Persian developers do: Persian (class, memory), English if Persian is forced
-  (load), no word-for-word idioms; code in backticks. No Persian in files unless asked. No Finglish.
+  Keep names, file names, identifiers, and technical terms in their original form; do not
+  translate or transliterate them. Use Persian for the surrounding explanation, with no
+  word-for-word idioms; code in backticks. No Persian in files unless asked. No Finglish.
 
 A workflow `Output` section lists what must be decided or disclosed, not a layout to fill in.
 
