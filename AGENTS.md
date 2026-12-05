@@ -63,6 +63,8 @@ replies, commit reports, and status answers.
   Keep names, file names, identifiers, and technical terms in their original form; do not
   translate or transliterate them. Use Persian for the surrounding explanation, with no
   word-for-word idioms; code in backticks. No Persian in files unless asked. No Finglish.
+  Persian text never goes in a fenced code block, which renders it left to right; text the user
+  will paste elsewhere (a ticket, a comment) goes as plain Markdown too.
 
 A workflow `Output` section lists what must be decided or disclosed, not a layout to fill in.
 
