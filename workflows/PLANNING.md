@@ -31,6 +31,9 @@ materially change behavior, architecture, data, security, or scope.
    tests only as applicable.
 4. Inspect neighboring code to learn the project's established pattern.
 5. Load only relevant project-profile sources.
+6. Before proposing an approach, confirm in code that every mechanism it relies on exists and
+   works that way (for example, whether a screen can return a result without popping back). Give
+   each option's real cost, such as extra navigations, instead of hiding it.
 
 Do not inventory the entire repository. Stop when the plan can name exact change points and
 verification paths with acceptable confidence.
