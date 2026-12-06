@@ -37,6 +37,8 @@ needed.
     object it built (`TESTING.md` Quality Rules).
   - Leave out an argument equal to the parameter's default (`asListContent(false)`); pass one
     only to override it.
+  - State holds the fewest fields that can express it: when one field only qualifies another (a
+    loading flag plus which item), merge them into one nullable value (`loadingId: String?`).
 - Never expose secrets, credentials, private configuration, or sensitive user data.
 - Design files (Figma and similar) are read-only for agents, even when the account can edit:
   view, zoom, and export to inspect; never edit, move, rename, or comment. To suggest a design
