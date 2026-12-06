@@ -36,6 +36,9 @@ needed.
   - Tests assert literal expected values, never values read from the code under test or an
     object it built (`TESTING.md` Quality Rules).
 - Never expose secrets, credentials, private configuration, or sensitive user data.
+- Design files (Figma and similar) are read-only for agents, even when the account can edit:
+  view, zoom, and export to inspect; never edit, move, rename, or comment. To suggest a design
+  change, write it up (text or a mockup outside the file) for the user to take to the designer.
 - Launch, install, or run apps on an emulator/simulator only when the user explicitly requests
   that run. General approval to implement or verify a task does not authorize emulator runs.
 - When the user asks to change "the rules", "your skills", or "the workflow", edit
