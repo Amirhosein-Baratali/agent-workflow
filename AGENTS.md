@@ -35,6 +35,8 @@ needed.
     it already exists elsewhere does not prove it fits.
   - Tests assert literal expected values, never values read from the code under test or an
     object it built (`TESTING.md` Quality Rules).
+  - Leave out an argument equal to the parameter's default (`asListContent(false)`); pass one
+    only to override it.
 - Never expose secrets, credentials, private configuration, or sensitive user data.
 - Design files (Figma and similar) are read-only for agents, even when the account can edit:
   view, zoom, and export to inspect; never edit, move, rename, or comment. To suggest a design
