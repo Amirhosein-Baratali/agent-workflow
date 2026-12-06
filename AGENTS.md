@@ -42,6 +42,9 @@ needed.
   - When the user points at an existing look or behavior ("like the loading button"), find its
     implementation and reuse that piece (a modifier, a function) before building one. To trigger
     existing behavior, call its existing function instead of adding a helper beside it.
+  - Add no comment that explains a decision or fact from the conversation (what a field means,
+    why a navigate pops a screen). Code and names carry it; comment only what the project's own
+    comments would, and keep existing comments.
 - Never expose secrets, credentials, private configuration, or sensitive user data.
 - Design files (Figma and similar) are read-only for agents, even when the account can edit:
   view, zoom, and export to inspect; never edit, move, rename, or comment. To suggest a design
