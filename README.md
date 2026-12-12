@@ -51,8 +51,8 @@ Then link each project checkout to its profile, once per checkout:
 If the profile does not exist yet, the script creates it from the template. Fill it in, or ask
 your agent to draft it from the repository and review the result.
 
-Moving to another computer by copying the folder works too, and brings your private profiles
-along. Run `install.sh` once there, then `link-project.sh` in each checkout.
+Profiles live in their own private repository. On another computer, clone it into
+`~/agent-workflow/profiles`, run `install.sh` once, then `link-project.sh` in each checkout.
 
 ## What `install.sh` does
 
@@ -78,7 +78,7 @@ workflows/             one file per phase, loaded only when needed
   TESTING.md  COMMIT.md  RESEARCH.md  LEARNING.md
   FEATURE.md  FIX.md  REFACTOR.md  SMALL_CHANGE.md  LARGE_CHANGE.md
 templates/PROJECT_PROFILE.md
-profiles/              your private project profiles (git-ignored, never pushed)
+profiles/              your private project profiles (a separate private repository, git-ignored here)
 install.sh  link-project.sh  lib.sh
 SOURCES.md             research behind the rules
 BOOTSTRAP_PROMPT.md
@@ -98,8 +98,8 @@ Hard size limits keep the pack small: `AGENTS.md` â‰¤ 150 lines, each workflow â
 ## Privacy
 
 Project profiles often hold internal details: architecture, security setup, CI. `profiles/` is
-git-ignored except its README, so pushing this repository never publishes them. Back them up
-separately if you need to, for example in a private repository.
+a separate private repository that this one git-ignores, so pushing this repository never
+publishes them.
 
 ## Updating
 
