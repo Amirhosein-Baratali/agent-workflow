@@ -1,4 +1,3 @@
-# Private project profiles: never published.
-profiles/*
-!profiles/README.md
+# Private project profiles: a separate private repository, never published.
+profiles/
 .DS_Store
