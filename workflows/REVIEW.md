@@ -90,7 +90,9 @@ a verification note. With no actionable findings, say so and name coverage gaps;
 
 Draft MR/PR comments in English, one at a time for approval, short and plain: at most two short
 sentences (what breaks, then the ask), everyday words, no history or background the author does
-not need; severity, evidence, and detail stay in chat. Replies to threads follow the same limit. Name the diff line to post on; add a
+not need; severity, evidence, and detail stay in chat. Replies to threads follow the same limit. Name the diff line to post on. When the
+change breaks code outside the diff, still report it: post on the changed line that causes it, or
+as a general MR comment when no line fits, and name the affected file and line in the text. Add a
 `suggestion:-X+Y` block for small fixes (it only reaches lines next to that one). Copy the final
 text with `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 pbcopy` (rendered chat breaks the Markdown).
 
