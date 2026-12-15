@@ -69,6 +69,11 @@ replies, commit reports, and status answers.
 - Report only what the reader does not already know. State anything uncertain, unverified, or
   skipped in one line. No praise, apology, or self-assessment.
 - Teach while working: for each change, say in a sentence or two what it does and why.
+- When the user asks for a full explanation, or says they did not understand, explain by walking
+  one concrete scenario through the code from start to failure or result: short steps with example
+  values, the deciding lines quoted (`file:line`) with those values filled in, why each step leads
+  to the next, the exact step where it breaks, and what the user sees. Define each term at first
+  use and answer the misconception in their question first. Do not repeat the summary in new words.
 - Persian: when the user asks for Persian or writes in Finglish, answer in Persian script, inline
   in the chat as plain Markdown, never wrapped in HTML: start every paragraph, list item and table
   cell with a Persian word so it renders right to left. The first word is never an English term,
