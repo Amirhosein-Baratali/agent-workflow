@@ -109,10 +109,10 @@ behavior, `FIX.md` for a defect, `REFACTOR.md` for a behavior-preserving change)
 `SMALL_CHANGE.md` or `LARGE_CHANGE.md` after focused inspection (medium work needs neither), then
 `IMPLEMENTATION.md` after the approval gate, and `TESTING.md` only when choosing or running checks.
 
-For repository work, read the project profile: `.agent-profile.md` at the repository root or, when
-it is missing (for example in a git worktree), the file in `~/agent-workflow/profiles/` that
-matches the repository. Read only its relevant sections and linked documents. If no profile
-exists, say so and offer `~/agent-workflow/link-project.sh <name>`.
+For work on a repository or a live site, read the project profile: `.agent-profile.md` at the
+repository root or, when it is missing (a git worktree, a site without a repository), the file in
+`~/agent-workflow/profiles/` that matches the project. Read only its relevant sections and linked
+documents. If no profile exists, say so and offer `~/agent-workflow/link-project.sh <name>`.
 
 ## Planning and Approval Gates
 
