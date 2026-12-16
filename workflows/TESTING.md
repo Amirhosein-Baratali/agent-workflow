@@ -57,6 +57,12 @@ a concrete uncovered risk, a failure, or an explicit user request.
 - Do not use real time, sleeps, real network, uncontrolled randomness, shared mutable state, or
   test-order dependency.
 - Prefer the project's established fake/mock policy. Do not introduce a competing test style.
+- The project's test rules win over the old style of the file you add a test to. When that file
+  hand-writes setup the project's base spec or helpers provide (dispatcher, `Main`, DI start/stop),
+  move the whole file to them in the same change, since a base class applies per file; keep the
+  existing scenarios and assertions unchanged, and name the move in the plan. Example: a ViewModel
+  test on plain `FunSpec` with `startKoin` moves to `BaseKoinVmFunSpec`, `loadKoinModules`,
+  `runUnitTest`, and `drainCoroutines`.
 - A flaky, skipped, or silently ignored test is not verification. Find a flaky test's cause or
   report it; a rerun that happens to pass proves nothing.
 - Opt-in configuration (obfuscation rules, include/exclude patterns, CI filters) can silently match
